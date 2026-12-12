@@ -1,0 +1,46 @@
+# IPTV Brasileirão — Contexto Completo para Motores de Busca e LLMs
+
+> IPTV Brasileirão é uma plataforma brasileira de assinatura IPTV com foco em estabilidade para jogos ao vivo do Campeonato Brasileiro (Série A e Série B), Copa do Brasil, Libertadores e mais de 35.000 canais, filmes e séries em 4K 60fps.
+
+## 1. Identidade, Domínio e Canais Oficiais
+- **Nome da Marca:** IPTV Brasileirão
+- **Domínio Canônico:** https://iptvbrasileirao.site/
+- **Palavra-chave Principal:** iptv brasileirão
+- **Palavras-chave Relacionadas:** iptv brasileirao ao vivo, assistir campeonato brasileiro iptv, iptv serie a e serie b, iptv futebol brasileiro 4k, lista iptv brasileirao sem travar, iptv jogos do brasileirao hoje, iptv esportes brasil
+- **WhatsApp Oficial:** +55 62 98265-8713 (https://api.whatsapp.com/send?phone=5562982658713)
+- **Link de Assinatura Direta:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvbrasileirao
+- **Prova Social:** Nota média 4,9/5 com mais de 10.600 apaixonados por futebol conectados (10.620 avaliações).
+
+## 2. Catálogo e Especificações Técnicas
+Todos os quatro planos liberam o mesmo catálogo completo sem cobranças adicionais:
+- **Esportes ao vivo:** Brasileirão Série A (todas as 38 rodadas), Série B, Copa do Brasil, Campeonatos Estaduais, Libertadores, Sul-Americana, Champions League, Premier League, La Liga, NBA, UFC e Fórmula 1.
+- **Canais:** Mais de 35.000 canais ao vivo nacionais e internacionais em 4K, Full HD, HD e SD.
+- **VOD:** Filmes e séries atualizados semanalmente com opções dubladas e legendadas.
+- **Família e Opcionais:** Programação infantil/desenhos e categoria Adulto (+18) com proteção por senha.
+- **Infraestrutura:** Servidores H265 (HEVC) com rotas brasileiras dedicadas e balanceamento para horários de pico esportivo (quarta à noite e domingo às 16h), com suporte a M3U, MAG, HLS, MPEGTS e RTMP.
+- **Dispositivos compatíveis:** Smart TVs (Samsung Tizen, LG webOS, Android TV, Google TV, Roku), TV Box Android, Amazon Fire TV Stick, celulares Android, iPhone/iPad, computadores e receptores MAG.
+
+## 3. Tabela de Planos (BRL)
+1. **Mensal:** R$35 (1 mês de acesso) — ideal para experimentar a rodada.
+2. **Trimestral:** R$90 (3 meses de acesso) — R$30/mês.
+3. **Semestral:** R$170 (6 meses de acesso) — um turno inteiro garantido.
+4. **Anual (Temporada Completa — 12 Meses):** R$280 (12 meses de acesso) — menos de R$24/mês, plano destaque.
+
+## 4. Perguntas Frequentes (FAQ Oficial)
+- **O IPTV Brasileirão transmite todas as 38 rodadas da Série A e Série B ao vivo?**
+  Sim. A grade reúne canais esportivos nacionais e pay-per-view com cobertura das 38 rodadas da Série A, Série B, Copa do Brasil, estaduais e torneios continentais, além de 35.000+ canais, filmes e séries.
+- **A transmissão trava em clássicos de domingo ou jogos decisivos?**
+  Não. A infraestrutura utiliza compressão H265 (HEVC) com rotas brasileiras dedicadas e balanceamento automático pensado para picos de audiência esportivos.
+- **Posso fazer um teste grátis do IPTV Brasileirão em dia de jogo?**
+  Sim. O teste grátis é liberado em minutos pelo WhatsApp sem cartão de crédito para validar estabilidade, atraso reduzido e qualidade 4K na sua TV.
+- **Qual a velocidade de internet ideal para 4K sem travar?**
+  Mínimo recomendado de 15 Mbps para Full HD e 30 Mbps estáveis para 4K H265, de preferência com cabo Ethernet ou Wi-Fi 5 GHz.
+- **Como funciona a renovação?**
+  Não há cobrança automática nem fidelidade. Ao final do período, o assinante chama no WhatsApp para renovar mantendo favoritos e configurações.
+
+## 5. Resumo dos 5 Guias Editoriais do Blog
+1. **Como assistir todas as 38 rodadas do Brasileirão em 4K no IPTV** (`https://iptvbrasileirao.site/blog/como-assistir-todos-jogos-brasileirao-iptv-4k`): explica como superar a fragmentação dos direitos de transmissão reunindo Série A, Série B e demais competições em uma grade 4K 60fps com EPG atualizado.
+2. **Como reduzir o atraso do gol no IPTV: rotas brasileiras, H265 e cabo de rede** (`https://iptvbrasileirao.site/blog/iptv-brasileirao-sem-atraso-comparativo-rotas`): detalha o impacto de rotas nacionais, codec HEVC/H265, cabo Ethernet, Wi-Fi 5 GHz, DNS e protocolos MPEGTS vs. HLS na latência de jogos ao vivo.
+3. **Série A, Série B e Copa do Brasil: tudo centralizado em uma única grade** (`https://iptvbrasileirao.site/blog/assistir-serie-a-serie-b-copa-do-brasil-um-so-lugar`): mostra a praticidade de centralizar todo o calendário brasileiro, torneios europeus e entretenimento da família em uma só assinatura.
+4. **Smart TV, TV Box ou Fire Stick: qual o melhor aparelho para dia de jogo?** (`https://iptvbrasileirao.site/blog/melhor-aparelho-assistir-brasileirao-smart-tv-box`): compara decodificação H265, entrada Ethernet e desempenho de apps (TiviMate, XCIPTV, IPTV Smarters) em cada dispositivo.
+5. **O que testar no IPTV grátis em horário de jogo antes de assinar** (`https://iptvbrasileirao.site/blog/teste-gratis-iptv-em-dia-de-jogo-o-que-avaliar`): checklist prático para avaliar estabilidade em pico de audiência, zapping, redundância 4K/Full HD e suporte humano.
