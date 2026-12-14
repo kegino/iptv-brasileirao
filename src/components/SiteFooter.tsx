@@ -21,7 +21,7 @@ export function SiteFooter() {
               height={40}
               loading="lazy"
               decoding="async"
-              className="size-10 rounded-xl ring-1 ring-[#EAB308]/40"
+              className="size-10 rounded-xl /40 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <div>
               <span className="block leading-none text-white">IPTV Brasileirão</span>

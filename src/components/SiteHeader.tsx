@@ -51,7 +51,7 @@ export function SiteHeader() {
             width={38}
             height={38}
             decoding="async"
-            className="size-9 rounded-xl shadow-xs ring-1 ring-[#15803D]/25"
+            className="size-9 rounded-xl shadow-xs /25 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="flex flex-col leading-none">
             <span className="tracking-tight text-[#0B2545]">
