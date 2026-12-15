@@ -119,7 +119,7 @@ function PostPage() {
           <div className="mt-5 flex flex-wrap items-center gap-3 border-y border-slate-200 py-3 text-sm font-medium text-slate-600">
             <span className="text-[#0B2545] font-semibold">{post.author}</span>
             <span aria-hidden="true">•</span>
-            <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span>
+            <span>{new Date(post.date).toLocaleDateString("pt-BR", { timeZone: "UTC" })}</span>
             <span aria-hidden="true">•</span>
             <span className="flex items-center gap-1">
               <Clock className="size-3.5 text-[#CA8A04]" aria-hidden="true" /> {post.readTime}

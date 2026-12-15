@@ -21,7 +21,7 @@ const variants = {
   navy: "bg-[#0B2545] text-white shadow-sm hover:bg-[#133560] hover:shadow-navy",
   gold: "bg-[#EAB308] text-[#0B2545] font-bold shadow-sm hover:bg-[#FACC15]",
   secondary: "bg-white text-[#0B2545] border border-slate-300 shadow-xs hover:bg-slate-50 hover:border-slate-400",
-  whatsapp: "bg-[#16A34A] text-white shadow-sm hover:bg-[#15803D] hover:shadow-glow",
+  whatsapp: "bg-[#15803D] text-white shadow-sm hover:bg-[#166534] hover:shadow-glow",
   ghost: "text-[#0B2545] border border-slate-200 bg-slate-50/70 hover:bg-slate-100 hover:border-slate-300",
   "ghost-light": "text-white border border-white/25 bg-white/10 hover:bg-white/20",
 };
